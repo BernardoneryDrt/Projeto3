@@ -2,6 +2,7 @@ body {
   font-family: Arial, sans-serif;
   background-color: #f4f6f8; 
   display: flex;
+  justify-content: center;
   aling-items: center;  
   height: 100vh;
 }
