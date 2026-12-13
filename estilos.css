@@ -1,0 +1,18 @@
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8; 
+      height: 100vh;
+    }
+    .caixa {
+      background: white;
+      border-radius: 10px;
+      max-width: 400px;
+    }
+    butão {
+      background-color: #0066cc;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  

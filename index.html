@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <link rel="stylesheet" href="estilos.css">
+<head>
+  <meta charset="UTF-8">
+  <title>Saída de Dados e Consola</title>
+</head>
+<body>
+
+  <div class="caixa">
+    <h2>Simulador de Processo</h2>
+    <p>Abre a consola do navegador na tecla F12 antes de clicar no botão.</p>
+    <butão onclick="iniciarProcesso()">Iniciar Processo</butão>
+  </div>
+
+  <script>
+    console.log("[ESTADO] Página carregada com sucesso. A aguardar ação do utilizador...");
+
+    function iniciarProcesso() {
+      console.log("[ESTADO] Passo 1: O utilizador iniciou o processo.");
+      console.log("[INFO] A preparar dados para envio...");
+
+      let resposta = confirm("Deseja  avançar para a fase final do processo?");
+
+      if (resposta === true) {
+        console.log("O utilizador confirmou. A avançar para a fase final...");
+        console.log("Processo concluído");
+        alert("Processo concluído com sucesso!");
+      } else {
+        console.warn("O utilizador cancelou a operação. O processo foi interrompido.");
+        alert("Operação cancelada.");
+      }
+    }
+  </script>
+
+</body>
+</html>
