@@ -12,26 +12,8 @@
     <p>Abre a consola do navegador na tecla F12 antes de clicar no botão.</p>
     <button onclick="iniciarProcesso()">Iniciar Processo</button>
   </div>
-
-  <script>
-    console.log("[ESTADO] Página carregada com sucesso. A aguardar ação do utilizador...");
-
-    function iniciarProcesso() {
-      console.log(" O utilizador iniciou o processo.");
-      console.log(" A preparar dados para envio");
-
-      let resposta = confirm("Deseja  avançar para a fase final do processo?");
-
-      if (resposta === true) {
-        console.log("O utilizador confirmou. A avançar para a fase final...");
-        console.log("Processo concluído");
-        alert("Processo concluído com sucesso!");
-      } else {
-        console.warn("O utilizador cancelou a operação. O processo foi interrompido.");
-        alert("Operação cancelada.");
-      }
-    }
-  </script>
-
+  
+ <script src="script.js"></script>
+  
 </body>
 </html>
