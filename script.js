@@ -1,5 +1,5 @@
 
-    console.log("[ESTADO] Página carregada com sucesso. A aguardar ação do utilizador...");
+    console.log("Página carregada com sucesso. A aguardar ação do utilizador ");
 
     function iniciarProcesso() {
       console.log(" O utilizador iniciou o processo.");
@@ -15,3 +15,4 @@
         console.warn("O utilizador cancelou a operação. O processo foi interrompido.");
         alert("Operação cancelada.");
       }
+    }    
