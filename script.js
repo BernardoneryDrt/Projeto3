@@ -1,4 +1,4 @@
-<script>
+
     console.log("[ESTADO] Página carregada com sucesso. A aguardar ação do utilizador...");
 
     function iniciarProcesso() {
@@ -15,4 +15,3 @@
         console.warn("O utilizador cancelou a operação. O processo foi interrompido.");
         alert("Operação cancelada.");
       }
-  </script>
