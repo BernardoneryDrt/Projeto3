@@ -3,7 +3,7 @@
 
      // o que vai acontecer quando alguém clicar no botão
     function iniciarProcesso() {
-	 // Avisos na consola só para quem a abriu (F12)
+	 // avisos na consola só para quem a abriu (F12)
       console.log(" O utilizador iniciou o processo.");
       console.log(" A preparar dados para envio");
 
